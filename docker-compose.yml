@@ -1,0 +1,12 @@
+﻿services:
+  notice2action:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "3000:3000"
+    environment:
+      NEXT_PUBLIC_SUPABASE_URL: ""
+      NEXT_PUBLIC_SUPABASE_ANON_KEY: ""
+      GEMINI_API_KEY: ""
+      GEMINI_MODEL: "gemini-2.5-flash"
